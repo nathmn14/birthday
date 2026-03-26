@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joyeux anniversaire Padith</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="sky-glow glow-left"></div>
+      <div class="sky-glow glow-right"></div>
+
+      <div class="stars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <div class="balloons" aria-hidden="true">
+        <span class="balloon coral"></span>
+        <span class="balloon gold"></span>
+        <span class="balloon teal"></span>
+        <span class="balloon cream"></span>
+      </div>
+
+      <main class="celebration-card">
+        <p class="eyebrow">Une page pleine de lumiere pour toi</p>
+        <h1>Joyeux anniversaire <span>Padith</span></h1>
+        <p class="lead">
+          Que cette journee t'apporte de la joie, de l'energie, des sourires
+          et plein de beaux souvenirs.
+        </p>
+
+        <section class="cake-scene" aria-label="Gateau d'anniversaire anime">
+          <div class="candles">
+            <span class="candle">
+              <span class="flame"></span>
+            </span>
+            <span class="candle">
+              <span class="flame"></span>
+            </span>
+            <span class="candle">
+              <span class="flame"></span>
+            </span>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="plate"></div>
+        </section>
+
+        <section class="wish-panel" aria-live="polite">
+          <p class="wish-label">Voeux animes</p>
+          <div class="wish-frame">
+            <p id="wishText" class="wish-text">
+              Que ton sourire illumine cette nouvelle annee.
+            </p>
+          </div>
+          <div class="wish-progress" aria-hidden="true">
+            <span id="wishBar"></span>
+          </div>
+        </section>
+
+        <div class="actions">
+          <button id="celebrateButton" type="button">Lancer la fete</button>
+          <p class="signature">Avec beaucoup d'affection et de bonnes ondes.</p>
+        </div>
+      </main>
+
+      <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+      <div id="sparkLayer" class="spark-layer" aria-hidden="true"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
